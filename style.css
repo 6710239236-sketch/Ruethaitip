@@ -1,0 +1,22 @@
+.banner{
+width: 100%;
+max-width: 100%;
+}
+.benner img {
+width: 100;
+height: auto;
+display: block;
+}
+.banner {
+    background: rgb(177, 17, 17);
+    padding: 12%;
+    display: flex;
+    gap: 20px  ;
+}
+.banner a {
+    color: rgb(255, 147, 6);
+    text-decoration: none;
+}
+.banner a:hover{
+    color: aqua;
+}
